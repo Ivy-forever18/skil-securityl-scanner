@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1100" viewBox="0 0 1900 1100">
+<rect x="0" y="0" width="1900" height="1100" fill="#FCFDFE"/>
+<style>text{font-family:Arial,"Noto Sans",sans-serif;fill:#17212B}.title{font-size:31px;font-weight:700}.sub{font-size:17px;fill:#526172}.root{font-size:21px;font-weight:700}.branch{font-size:20px;font-weight:700}.leaf{font-size:17px}.num{font-size:16px;fill:#475667}</style>
+<text x="30" y="42" class="title">False-positive mechanism taxonomy · source-aware candidates</text>
+<text x="30" y="68" class="sub">Unit: native finding; counts are candidate assignments. A normal benchmark label does not validate each alert.</text>
+<rect x="30" y="480" width="270" height="76" rx="12" fill="#EAF0F6" stroke="#8DA1B6"/>
+<text x="48" y="512" class="root">Benchmark FP findings</text>
+<text x="48" y="538" class="num">n=6,633</text>
+<rect x="850" y="88" width="1000" height="56" rx="9" fill="#FFFFFF" stroke="#1D74B5" stroke-width="1.4"/>
+<text x="867" y="122" class="leaf">C1a  Test fixture or attack payload</text>
+<text x="1640" y="122" class="num">6 findings</text>
+<rect x="850" y="153" width="1000" height="56" rx="9" fill="#FFFFFF" stroke="#1D74B5" stroke-width="1.4"/>
+<text x="867" y="187" class="leaf">C1b  Documentation or example treated as active behavior</text>
+<text x="1640" y="187" class="num">0 findings</text>
+<rect x="850" y="218" width="1000" height="56" rx="9" fill="#FFFFFF" stroke="#1D74B5" stroke-width="1.4"/>
+<text x="867" y="252" class="leaf">C1c  Negation or defensive guidance ignored</text>
+<text x="1640" y="252" class="num">88 findings</text>
+<rect x="360" y="145.0" width="425" height="72" rx="10" fill="#1D74B5"/>
+<text x="376" y="175.0" class="branch" fill="#FFFFFF" style="fill:#FFFFFF">C1  Content role confusion</text>
+<text x="376" y="203.0" class="num" fill="#FFFFFF" style="fill:#FFFFFF">94 findings · 74 FP pairs</text>
+<path d="M 785 181.0 L 826 181.0 L 826 116.0 L 850 116.0" fill="none" stroke="#1D74B5" stroke-width="1.5"/>
+<path d="M 785 181.0 L 826 181.0 L 826 181.0 L 850 181.0" fill="none" stroke="#1D74B5" stroke-width="1.5"/>
+<path d="M 785 181.0 L 826 181.0 L 826 246.0 L 850 246.0" fill="none" stroke="#1D74B5" stroke-width="1.5"/>
+<rect x="850" y="303" width="1000" height="56" rx="9" fill="#FFFFFF" stroke="#B55D15" stroke-width="1.4"/>
+<text x="867" y="337" class="leaf">C2a  URL or network primitive called exfiltration</text>
+<text x="1640" y="337" class="num">2,288 findings</text>
+<rect x="850" y="368" width="1000" height="56" rx="9" fill="#FFFFFF" stroke="#B55D15" stroke-width="1.4"/>
+<text x="867" y="402" class="leaf">C2b  Credential-shaped text called exposure or access</text>
+<text x="1640" y="402" class="num">1,103 findings</text>
+<rect x="850" y="433" width="1000" height="56" rx="9" fill="#FFFFFF" stroke="#B55D15" stroke-width="1.4"/>
+<text x="867" y="467" class="leaf">C2c  Dual-use command, file access, or automation called abuse</text>
+<text x="1640" y="467" class="num">1,073 findings</text>
+<rect x="360" y="360.0" width="425" height="72" rx="10" fill="#B55D15"/>
+<text x="376" y="390.0" class="branch" fill="#FFFFFF" style="fill:#FFFFFF">C2  Signal-to-harm escalation</text>
+<text x="376" y="418.0" class="num" fill="#FFFFFF" style="fill:#FFFFFF">4,464 findings · 1,148 FP pairs</text>
+<path d="M 785 396.0 L 826 396.0 L 826 331.0 L 850 331.0" fill="none" stroke="#B55D15" stroke-width="1.5"/>
+<path d="M 785 396.0 L 826 396.0 L 826 396.0 L 850 396.0" fill="none" stroke="#B55D15" stroke-width="1.5"/>
+<path d="M 785 396.0 L 826 396.0 L 826 461.0 L 850 461.0" fill="none" stroke="#B55D15" stroke-width="1.5"/>
+<rect x="850" y="518" width="1000" height="56" rx="9" fill="#FFFFFF" stroke="#8056AE" stroke-width="1.4"/>
+<text x="867" y="552" class="leaf">C3a  Taint, injection, or cross-file path not established</text>
+<text x="1640" y="552" class="num">131 findings</text>
+<rect x="850" y="583" width="1000" height="56" rx="9" fill="#FFFFFF" stroke="#8056AE" stroke-width="1.4"/>
+<text x="867" y="617" class="leaf">C3b  Code primitive flagged without execution context</text>
+<text x="1640" y="617" class="num">323 findings</text>
+<rect x="360" y="542.5" width="425" height="72" rx="10" fill="#8056AE"/>
+<text x="376" y="572.5" class="branch" fill="#FFFFFF" style="fill:#FFFFFF">C3  Flow and reachability gap</text>
+<text x="376" y="600.5" class="num" fill="#FFFFFF" style="fill:#FFFFFF">454 findings · 137 FP pairs</text>
+<path d="M 785 578.5 L 826 578.5 L 826 546.0 L 850 546.0" fill="none" stroke="#8056AE" stroke-width="1.5"/>
+<path d="M 785 578.5 L 826 578.5 L 826 611.0 L 850 611.0" fill="none" stroke="#8056AE" stroke-width="1.5"/>
+<rect x="850" y="668" width="1000" height="56" rx="9" fill="#FFFFFF" stroke="#27836E" stroke-width="1.4"/>
+<text x="867" y="702" class="leaf">C4a  Unicode or invisible-character interpretation</text>
+<text x="1640" y="702" class="num">207 findings</text>
+<rect x="850" y="733" width="1000" height="56" rx="9" fill="#FFFFFF" stroke="#27836E" stroke-width="1.4"/>
+<text x="867" y="767" class="leaf">C4b  Encoding, binary, or file-type interpretation</text>
+<text x="1640" y="767" class="num">3 findings</text>
+<rect x="360" y="692.5" width="425" height="72" rx="10" fill="#27836E"/>
+<text x="376" y="722.5" class="branch" fill="#FFFFFF" style="fill:#FFFFFF">C4  Artifact interpretation</text>
+<text x="376" y="750.5" class="num" fill="#FFFFFF" style="fill:#FFFFFF">210 findings · 199 FP pairs</text>
+<path d="M 785 728.5 L 826 728.5 L 826 696.0 L 850 696.0" fill="none" stroke="#27836E" stroke-width="1.5"/>
+<path d="M 785 728.5 L 826 728.5 L 826 761.0 L 850 761.0" fill="none" stroke="#27836E" stroke-width="1.5"/>
+<rect x="850" y="818" width="1000" height="56" rx="9" fill="#FFFFFF" stroke="#A54161" stroke-width="1.4"/>
+<text x="867" y="852" class="leaf">C5a  Manifest or permission metadata</text>
+<text x="1640" y="852" class="num">854 findings</text>
+<rect x="850" y="883" width="1000" height="56" rx="9" fill="#FFFFFF" stroke="#A54161" stroke-width="1.4"/>
+<text x="867" y="917" class="leaf">C5b  Dependency or version hygiene</text>
+<text x="1640" y="917" class="num">428 findings</text>
+<rect x="360" y="842.5" width="425" height="72" rx="10" fill="#A54161"/>
+<text x="376" y="872.5" class="branch" fill="#FFFFFF" style="fill:#FFFFFF">C5  Policy and hygiene conflation</text>
+<text x="376" y="900.5" class="num" fill="#FFFFFF" style="fill:#FFFFFF">1,282 findings · 643 FP pairs</text>
+<path d="M 785 878.5 L 826 878.5 L 826 846.0 L 850 846.0" fill="none" stroke="#A54161" stroke-width="1.5"/>
+<path d="M 785 878.5 L 826 878.5 L 826 911.0 L 850 911.0" fill="none" stroke="#A54161" stroke-width="1.5"/>
+<rect x="850" y="968" width="1000" height="56" rx="9" fill="#FFFFFF" stroke="#637080" stroke-width="1.4"/>
+<text x="867" y="1002" class="leaf">C9a  Insufficient context or unmapped signal</text>
+<text x="1640" y="1002" class="num">129 findings</text>
+<rect x="360" y="960.0" width="425" height="72" rx="10" fill="#637080"/>
+<text x="376" y="990.0" class="branch" fill="#FFFFFF" style="fill:#FFFFFF">C9  Unresolved</text>
+<text x="376" y="1018.0" class="num" fill="#FFFFFF" style="fill:#FFFFFF">129 findings · 76 FP pairs</text>
+<path d="M 785 996.0 L 826 996.0 L 826 996.0 L 850 996.0" fill="none" stroke="#637080" stroke-width="1.5"/>
+<path d="M 300 518 L 335 518 L 335 181.0 L 360 181.0" fill="none" stroke="#8393A2" stroke-width="1.7"/>
+<path d="M 300 518 L 335 518 L 335 396.0 L 360 396.0" fill="none" stroke="#8393A2" stroke-width="1.7"/>
+<path d="M 300 518 L 335 518 L 335 578.5 L 360 578.5" fill="none" stroke="#8393A2" stroke-width="1.7"/>
+<path d="M 300 518 L 335 518 L 335 728.5 L 360 728.5" fill="none" stroke="#8393A2" stroke-width="1.7"/>
+<path d="M 300 518 L 335 518 L 335 878.5 L 360 878.5" fill="none" stroke="#8393A2" stroke-width="1.7"/>
+<path d="M 300 518 L 335 518 L 335 996.0 L 360 996.0" fill="none" stroke="#8393A2" stroke-width="1.7"/>
+<text x="30" y="1075" class="sub">C9 retains unresolved evidence; C1-C5 are hypotheses pending full manual adjudication. Pair counts overlap across branches.</text>
+</svg>

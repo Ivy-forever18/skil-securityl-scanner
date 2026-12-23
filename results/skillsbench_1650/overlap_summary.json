@@ -1,0 +1,16 @@
+{
+  "external_cases": 1650,
+  "exact_skill_md_overlap": 3,
+  "exact_package_overlap": 1,
+  "exact_package_label_pairs": {
+    "benign|malicious": 1
+  },
+  "discordant_examples": [
+    {
+      "external_case": "benign_0502",
+      "external_label": "benign",
+      "skilltrustbench_case": "case_05560",
+      "skilltrustbench_label": "malicious"
+    }
+  ]
+}

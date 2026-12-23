@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cross-Representation Skill Evidence Graph",
+  "type": "object",
+  "required": ["schema_version", "case_id", "nodes", "edges", "scanner_claims"],
+  "properties": {
+    "schema_version": {"const": "0.1"},
+    "case_id": {"type": "string", "pattern": "^case_[0-9]+$"},
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "label"],
+        "properties": {
+          "id": {"type": "string"},
+          "type": {"enum": ["skill", "file", "url", "dependency", "environment_variable", "command", "scanner_finding", "capability"]},
+          "label": {"type": "string"},
+          "evidence": {"type": "object"}
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source", "target", "relation"],
+        "properties": {
+          "source": {"type": "string"}, "target": {"type": "string"},
+          "relation": {"enum": ["contains", "references", "uses", "declares", "executes", "reports", "supports", "contradicts"]},
+          "evidence": {"type": "object"}
+        }
+      }
+    },
+    "scanner_claims": {"type": "array"}
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "mapping_sha256": "9b7688c103980be572f51d3fb64c53304cc03b10ebbb1afffca73e5b720c1541",
+  "all_1000": {
+    "cases": 1000,
+    "labels_by_scanner": {
+      "skillspector": {
+        "Safe": 379,
+        "Malicious": 339,
+        "Warning": 279,
+        "Error": 3
+      },
+      "skillfortify": {
+        "Malicious": 560,
+        "Safe": 426,
+        "Warning": 14
+      },
+      "agentseal": {
+        "Safe": 589,
+        "Warning": 232,
+        "Malicious": 179
+      },
+      "cisco": {
+        "Safe": 562,
+        "Warning": 232,
+        "Malicious": 206
+      },
+      "semgrep": {
+        "Safe": 976,
+        "Warning": 20,
+        "Error": 4
+      }
+    },
+    "primary_categories": {
+      "safe_malicious_conflict": 666,
+      "all_safe": 145,
+      "single_scanner_alert": 124,
+      "majority_minority_split": 58,
+      "error_or_incomplete": 7
+    },
+    "all_agree": 145,
+    "safe_malicious_conflicts": 670,
+    "single_scanner_alerts": 242,
+    "majority_minority_splits": 658,
+    "no_majority": 190,
+    "cases_with_error": 7
+  },
+  "strict_version_912": {
+    "cases": 912,
+    "labels_by_scanner": {
+      "skillspector": {
+        "Safe": 329,
+        "Malicious": 312,
+        "Warning": 268,
+        "Error": 3
+      },
+      "skillfortify": {
+        "Malicious": 511,
+        "Safe": 388,
+        "Warning": 13
+      },
+      "agentseal": {
+        "Safe": 533,
+        "Warning": 215,
+        "Malicious": 164
+      },
+      "cisco": {
+        "Safe": 497,
+        "Warning": 216,
+        "Malicious": 199
+      },
+      "semgrep": {
+        "Safe": 888,
+        "Warning": 20,
+        "Error": 4
+      }
+    },
+    "primary_categories": {
+      "safe_malicious_conflict": 610,
+      "all_safe": 124,
+      "single_scanner_alert": 116,
+      "majority_minority_split": 55,
+      "error_or_incomplete": 7
+    },
+    "all_agree": 124,
+    "safe_malicious_conflicts": 614,
+    "single_scanner_alerts": 213,
+    "majority_minority_splits": 601,
+    "no_majority": 180,
+    "cases_with_error": 7
+  },
+  "interpretation": "Agreement is not ground truth. False-positive rates require reference labels or manual adjudication."
+}

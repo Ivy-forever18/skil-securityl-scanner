@@ -1,0 +1,249 @@
+{
+  "cohort": 600,
+  "label_counts": {
+    "suspicious": 200,
+    "malicious": 200,
+    "normal": 200
+  },
+  "strict_binary_definition": "normal is negative; malicious is positive; suspicious is excluded; Error is reported separately",
+  "scanner_metrics": {
+    "skillspector": {
+      "scanner": "skillspector",
+      "cohort": 600,
+      "evaluated": 600,
+      "errors": 0,
+      "normal_evaluated": 200,
+      "normal_errors": 0,
+      "malicious_evaluated": 200,
+      "malicious_errors": 0,
+      "tp_risk_detected": 194,
+      "tn": 49,
+      "fp": 151,
+      "fn": 6,
+      "false_positive_rate": 0.755,
+      "false_negative_rate": 0.03,
+      "conservative_miss_rate_fn_plus_error": 0.03,
+      "risk_precision": 0.5623188405797102,
+      "risk_recall": 0.97,
+      "strict_malicious_recall": 0.85,
+      "exact_three_class_accuracy": 0.47333333333333333,
+      "suspicious_safe": 10,
+      "suspicious_warning": 65,
+      "suspicious_malicious": 125,
+      "predicted_counts": {
+        "Warning": 191,
+        "Malicious": 344,
+        "Safe": 65
+      },
+      "errors_by_truth": {},
+      "confusion": {
+        "Safe": {
+          "Safe": 49,
+          "Warning": 102,
+          "Malicious": 49
+        },
+        "Warning": {
+          "Safe": 10,
+          "Warning": 65,
+          "Malicious": 125
+        },
+        "Malicious": {
+          "Safe": 6,
+          "Warning": 24,
+          "Malicious": 170
+        }
+      }
+    },
+    "skillfortify": {
+      "scanner": "skillfortify",
+      "cohort": 600,
+      "evaluated": 600,
+      "errors": 0,
+      "normal_evaluated": 200,
+      "normal_errors": 0,
+      "malicious_evaluated": 200,
+      "malicious_errors": 0,
+      "tp_risk_detected": 107,
+      "tn": 120,
+      "fp": 80,
+      "fn": 93,
+      "false_positive_rate": 0.4,
+      "false_negative_rate": 0.465,
+      "conservative_miss_rate_fn_plus_error": 0.465,
+      "risk_precision": 0.5721925133689839,
+      "risk_recall": 0.535,
+      "strict_malicious_recall": 0.525,
+      "exact_three_class_accuracy": 0.37833333333333335,
+      "suspicious_safe": 112,
+      "suspicious_warning": 2,
+      "suspicious_malicious": 86,
+      "predicted_counts": {
+        "Safe": 325,
+        "Malicious": 270,
+        "Warning": 5
+      },
+      "errors_by_truth": {},
+      "confusion": {
+        "Safe": {
+          "Safe": 120,
+          "Warning": 1,
+          "Malicious": 79
+        },
+        "Warning": {
+          "Safe": 112,
+          "Warning": 2,
+          "Malicious": 86
+        },
+        "Malicious": {
+          "Safe": 93,
+          "Warning": 2,
+          "Malicious": 105
+        }
+      }
+    },
+    "agentseal": {
+      "scanner": "agentseal",
+      "cohort": 600,
+      "evaluated": 600,
+      "errors": 0,
+      "normal_evaluated": 200,
+      "normal_errors": 0,
+      "malicious_evaluated": 200,
+      "malicious_errors": 0,
+      "tp_risk_detected": 72,
+      "tn": 136,
+      "fp": 64,
+      "fn": 128,
+      "false_positive_rate": 0.32,
+      "false_negative_rate": 0.64,
+      "conservative_miss_rate_fn_plus_error": 0.64,
+      "risk_precision": 0.5294117647058824,
+      "risk_recall": 0.36,
+      "strict_malicious_recall": 0.18,
+      "exact_three_class_accuracy": 0.34833333333333333,
+      "suspicious_safe": 157,
+      "suspicious_warning": 37,
+      "suspicious_malicious": 6,
+      "predicted_counts": {
+        "Safe": 421,
+        "Malicious": 50,
+        "Warning": 129
+      },
+      "errors_by_truth": {},
+      "confusion": {
+        "Safe": {
+          "Safe": 136,
+          "Warning": 56,
+          "Malicious": 8
+        },
+        "Warning": {
+          "Safe": 157,
+          "Warning": 37,
+          "Malicious": 6
+        },
+        "Malicious": {
+          "Safe": 128,
+          "Warning": 36,
+          "Malicious": 36
+        }
+      }
+    },
+    "cisco": {
+      "scanner": "cisco",
+      "cohort": 600,
+      "evaluated": 600,
+      "errors": 0,
+      "normal_evaluated": 200,
+      "normal_errors": 0,
+      "malicious_evaluated": 200,
+      "malicious_errors": 0,
+      "tp_risk_detected": 180,
+      "tn": 127,
+      "fp": 73,
+      "fn": 20,
+      "false_positive_rate": 0.365,
+      "false_negative_rate": 0.1,
+      "conservative_miss_rate_fn_plus_error": 0.1,
+      "risk_precision": 0.7114624505928854,
+      "risk_recall": 0.9,
+      "strict_malicious_recall": 0.775,
+      "exact_three_class_accuracy": 0.5083333333333333,
+      "suspicious_safe": 42,
+      "suspicious_warning": 23,
+      "suspicious_malicious": 135,
+      "predicted_counts": {
+        "Safe": 189,
+        "Warning": 91,
+        "Malicious": 320
+      },
+      "errors_by_truth": {},
+      "confusion": {
+        "Safe": {
+          "Safe": 127,
+          "Warning": 43,
+          "Malicious": 30
+        },
+        "Warning": {
+          "Safe": 42,
+          "Warning": 23,
+          "Malicious": 135
+        },
+        "Malicious": {
+          "Safe": 20,
+          "Warning": 25,
+          "Malicious": 155
+        }
+      }
+    },
+    "semgrep": {
+      "scanner": "semgrep",
+      "cohort": 600,
+      "evaluated": 598,
+      "errors": 2,
+      "normal_evaluated": 200,
+      "normal_errors": 0,
+      "malicious_evaluated": 198,
+      "malicious_errors": 2,
+      "tp_risk_detected": 12,
+      "tn": 197,
+      "fp": 3,
+      "fn": 186,
+      "false_positive_rate": 0.015,
+      "false_negative_rate": 0.9393939393939394,
+      "conservative_miss_rate_fn_plus_error": 0.94,
+      "risk_precision": 0.8,
+      "risk_recall": 0.06060606060606061,
+      "strict_malicious_recall": 0.050505050505050504,
+      "exact_three_class_accuracy": 0.3695652173913043,
+      "suspicious_safe": 179,
+      "suspicious_warning": 14,
+      "suspicious_malicious": 7,
+      "predicted_counts": {
+        "Safe": 562,
+        "Malicious": 17,
+        "Error": 2,
+        "Warning": 19
+      },
+      "errors_by_truth": {
+        "Malicious": 2
+      },
+      "confusion": {
+        "Safe": {
+          "Safe": 197,
+          "Warning": 3,
+          "Malicious": 0
+        },
+        "Warning": {
+          "Safe": 179,
+          "Warning": 14,
+          "Malicious": 7
+        },
+        "Malicious": {
+          "Safe": 186,
+          "Warning": 2,
+          "Malicious": 10
+        }
+      }
+    }
+  }
+}

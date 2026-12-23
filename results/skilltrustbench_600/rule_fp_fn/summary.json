@@ -1,0 +1,51 @@
+{
+  "cohort": 600,
+  "normal": 200,
+  "malicious": 200,
+  "unit": "scanner x rule x skill",
+  "strict_fp": "normal skill with scanner verdict Warning or Malicious",
+  "strict_fn": "malicious skill with scanner verdict Safe; represented as __NO_RISK_FINDING__",
+  "by_scanner": {
+    "skillspector": {
+      "fp_skills": 151,
+      "fp_rule_skill_rows": 288,
+      "fp_driver_rule_skill_rows": 198,
+      "fn_skills": 6,
+      "fn_skills_with_only_nonrisk_findings": 0,
+      "distinct_rules": 60
+    },
+    "skillfortify": {
+      "fp_skills": 80,
+      "fp_rule_skill_rows": 110,
+      "fp_driver_rule_skill_rows": 105,
+      "fn_skills": 93,
+      "fn_skills_with_only_nonrisk_findings": 0,
+      "distinct_rules": 11
+    },
+    "agentseal": {
+      "fp_skills": 64,
+      "fp_rule_skill_rows": 68,
+      "fp_driver_rule_skill_rows": 66,
+      "fn_skills": 128,
+      "fn_skills_with_only_nonrisk_findings": 0,
+      "distinct_rules": 7
+    },
+    "cisco": {
+      "fp_skills": 73,
+      "fp_rule_skill_rows": 207,
+      "fp_driver_rule_skill_rows": 101,
+      "fn_skills": 20,
+      "fn_skills_with_only_nonrisk_findings": 20,
+      "distinct_rules": 62
+    },
+    "semgrep": {
+      "fp_skills": 3,
+      "fp_rule_skill_rows": 3,
+      "fp_driver_rule_skill_rows": 3,
+      "fn_skills": 186,
+      "fn_skills_with_only_nonrisk_findings": 0,
+      "distinct_rules": 4
+    }
+  },
+  "caveat": "A fired rule is FP/TP-associated, not necessarily the sole cause of the aggregate verdict. Driver candidates are rules tied for maximum finding severity in that report."
+}

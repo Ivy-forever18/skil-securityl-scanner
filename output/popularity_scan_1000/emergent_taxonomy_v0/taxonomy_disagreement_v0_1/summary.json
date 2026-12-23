@@ -1,0 +1,6 @@
+{
+  "findings": 15131,
+  "categories": 11,
+  "samples_with_any_taxonomy_evidence": 986,
+  "note": "Category membership describes scanner-observed evidence themes; it does not establish correctness or harm."
+}

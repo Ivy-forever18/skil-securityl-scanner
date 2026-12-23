@@ -1,0 +1,42 @@
+{
+  "dataset_cases": 5520,
+  "normal_cases": 1643,
+  "scanner_case_tasks": 22080,
+  "definition": "For ground_truth=normal: Warning/Malicious=FP, Safe=TN, Error=unclassified; suspicious and malicious cases excluded.",
+  "by_scanner": {
+    "skillspector": {
+      "completed": 5520,
+      "scan_errors": 12,
+      "false_positives": 1255,
+      "true_negatives": 385,
+      "normal_errors": 3,
+      "false_positive_rate": 0.7652439024390244
+    },
+    "skillfortify": {
+      "completed": 5520,
+      "scan_errors": 1,
+      "false_positives": 745,
+      "true_negatives": 897,
+      "normal_errors": 1,
+      "false_positive_rate": 0.45371498172959807
+    },
+    "agentseal": {
+      "completed": 5520,
+      "scan_errors": 0,
+      "false_positives": 496,
+      "true_negatives": 1147,
+      "normal_errors": 0,
+      "false_positive_rate": 0.3018867924528302
+    },
+    "cisco": {
+      "completed": 5519,
+      "scan_errors": 1,
+      "false_positives": 632,
+      "true_negatives": 1010,
+      "normal_errors": 1,
+      "false_positive_rate": 0.3848964677222899
+    }
+  },
+  "normal_cases_any_fp": 1495,
+  "normal_cases_all_four_tn": 147
+}

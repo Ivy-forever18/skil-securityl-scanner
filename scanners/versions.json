@@ -1,0 +1,51 @@
+{
+  "captured_at": "2026-09-02",
+  "scanners": [
+    {
+      "name": "NVIDIA SkillSpector",
+      "version": "2.9.6",
+      "commit": "698e2bf29c7d32aa8211ada677382460c01900d7",
+      "repository": "https://github.com/NVIDIA/SkillSpector",
+      "structured_output": ["json", "sarif"],
+      "pilot_mode": "static --no-llm first; LLM-backed results reported separately"
+    },
+    {
+      "name": "Snyk Agent Scan",
+      "version": "0.6.0",
+      "commit": "a59b55af25196cefbad754cf1281b6cc6a11a722",
+      "repository": "https://github.com/snyk/agent-scan",
+      "structured_output": ["json"],
+      "pilot_mode": "requires Snyk authentication/API analysis; do not start MCP servers"
+    },
+    {
+      "name": "SkillFortify",
+      "version": "0.6.0",
+      "commit": "dbb5942deae46afdb5b85440d5f5d851c197c30e",
+      "repository": "https://github.com/qualixar/skillfortify",
+      "structured_output": ["json"],
+      "pilot_mode": "offline static scan"
+    },
+    {
+      "name": "AgentSeal",
+      "version": "0.10.0",
+      "commit": "7c2a22891465ac4c00bd45f4a50c742aa4651275",
+      "repository": "https://github.com/getagentseal/agentseal",
+      "structured_output": ["json", "sarif"],
+      "pilot_mode": "offline guard scan; no semantic optional dependency; worst verdict aggregated over each package's discovered Markdown files"
+    },
+    {
+      "name": "Cisco Skill Scanner",
+      "version": "2.0.14",
+      "repository": "https://github.com/cisco-ai-defense/skill-scanner",
+      "structured_output": ["json", "sarif"],
+      "pilot_mode": "core static + bytecode + pipeline analyzers, plus local behavioral dataflow; no LLM, VirusTotal, or cloud analyzers"
+    },
+    {
+      "name": "Semgrep Community Edition",
+      "version": "1.100.0",
+      "repository": "https://github.com/semgrep/semgrep",
+      "structured_output": ["json", "sarif"],
+      "pilot_mode": "offline pinned local rules in scanners/semgrep-skill-rules.yml; metrics and version checks disabled; pinned to the newest tested build compatible with this macOS 14 host"
+    }
+  ]
+}

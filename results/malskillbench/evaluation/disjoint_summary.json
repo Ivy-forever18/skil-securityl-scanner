@@ -1,0 +1,50 @@
+{
+  "exclusion": "Exact byte-identical package overlap with SkillTrustBench",
+  "cases": 7328,
+  "labels": {
+    "benign": 3961,
+    "malicious": 3367
+  },
+  "scanners": {
+    "agentseal": {
+      "FP": 1524,
+      "TN": 2437,
+      "benign_error": 0,
+      "FPR": 0.384751325422873,
+      "FN": 2127,
+      "TP": 1238,
+      "malicious_error": 2,
+      "FNR": 0.6320950965824665
+    },
+    "cisco": {
+      "FP": 1033,
+      "TN": 2924,
+      "benign_error": 4,
+      "FPR": 0.26105635582512005,
+      "FN": 1251,
+      "TP": 2115,
+      "malicious_error": 1,
+      "FNR": 0.3716577540106952
+    },
+    "skillfortify": {
+      "FP": 2613,
+      "TN": 1344,
+      "benign_error": 4,
+      "FPR": 0.6603487490523123,
+      "FN": 1127,
+      "TP": 2240,
+      "malicious_error": 0,
+      "FNR": 0.33471933471933474
+    },
+    "skillspector": {
+      "FP": 2180,
+      "TN": 1780,
+      "benign_error": 1,
+      "FPR": 0.5505050505050505,
+      "FN": 666,
+      "TP": 2700,
+      "malicious_error": 1,
+      "FNR": 0.19786096256684493
+    }
+  }
+}

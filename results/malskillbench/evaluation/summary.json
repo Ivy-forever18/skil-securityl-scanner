@@ -1,0 +1,53 @@
+{
+  "dataset": "malskillbench",
+  "cases": 7944,
+  "labels": {
+    "benign": 4000,
+    "malicious": 3944
+  },
+  "scanners": {
+    "skillspector": {
+      "FP": 2206,
+      "TN": 1793,
+      "FN": 884,
+      "TP": 3059,
+      "benign_errors": 1,
+      "malicious_errors": 1,
+      "FPR": 0.5516379094773693,
+      "FNR": 0.22419477555161044
+    },
+    "skillfortify": {
+      "FP": 2636,
+      "TN": 1360,
+      "FN": 1127,
+      "TP": 2817,
+      "benign_errors": 4,
+      "malicious_errors": 0,
+      "FPR": 0.6596596596596597,
+      "FNR": 0.2857505070993915
+    },
+    "agentseal": {
+      "FP": 1531,
+      "TN": 2469,
+      "FN": 2336,
+      "TP": 1606,
+      "benign_errors": 0,
+      "malicious_errors": 2,
+      "FPR": 0.38275,
+      "FNR": 0.5925925925925926
+    },
+    "cisco": {
+      "FP": 1046,
+      "TN": 2950,
+      "FN": 1564,
+      "TP": 2379,
+      "benign_errors": 4,
+      "malicious_errors": 1,
+      "FPR": 0.26176176176176175,
+      "FNR": 0.3966522952066954
+    }
+  },
+  "benign_cases_any_fp": 3350,
+  "malicious_cases_any_fn": 2909,
+  "definition": "benign+Warning/Malicious=benchmark FP; malicious+Safe=FN; Error excluded from denominators"
+}

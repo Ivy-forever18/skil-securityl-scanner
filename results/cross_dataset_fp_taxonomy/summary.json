@@ -1,0 +1,57 @@
+{
+  "unit": "native finding",
+  "total_findings": 60621,
+  "datasets": {
+    "SkillTrustBench": 10967,
+    "SkillsBench-1650": 6633,
+    "MalSkillBench": 43021
+  },
+  "broad_groups": {
+    "G1": {
+      "name": "Evidence and context",
+      "branches": [
+        "C1",
+        "C4"
+      ],
+      "finding_count": 8198
+    },
+    "G2": {
+      "name": "Behavior and flow",
+      "branches": [
+        "C2",
+        "C3"
+      ],
+      "finding_count": 41659
+    },
+    "G3": {
+      "name": "Risk and policy",
+      "branches": [
+        "C5"
+      ],
+      "finding_count": 10002
+    },
+    "G9": {
+      "name": "Unresolved",
+      "branches": [
+        "C9"
+      ],
+      "finding_count": 762
+    }
+  },
+  "candidate_cause_counts": {
+    "C1a": 463,
+    "C1b": 4465,
+    "C1c": 519,
+    "C2a": 26309,
+    "C2b": 6629,
+    "C2c": 6090,
+    "C3a": 1348,
+    "C3b": 1283,
+    "C4a": 2638,
+    "C4b": 113,
+    "C5a": 5298,
+    "C5b": 4704,
+    "C9a": 762
+  },
+  "status": "One shared taxonomy, automatically assigned candidates; not human-adjudicated causes"
+}
