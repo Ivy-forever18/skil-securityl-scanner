@@ -1,0 +1,58 @@
+{
+  "policy": "Existing frozen finding-based Safe=0, Warning/Malicious=1, Error=excluded pairwise",
+  "scanner_order": [
+    "skillspector",
+    "skillfortify",
+    "agentseal",
+    "cisco"
+  ],
+  "inputs": {
+    "skilltrustbench_full_5520": "results/skilltrustbench_full_5520/evaluation/all_predictions.csv",
+    "skillsbench_1650": "results/skillsbench_1650/evaluation/all_predictions.csv",
+    "malskillbench": "results/malskillbench/evaluation/all_predictions.csv"
+  },
+  "by_dataset": {
+    "skilltrustbench_full_5520": {
+      "cases": 5520,
+      "case_disagreements": 4536,
+      "complete_four_cases": 5507,
+      "complete_four_disagreements": 4527,
+      "error_cases": 13,
+      "pair_skillspector__skillfortify": 2577,
+      "pair_skillspector__agentseal": 3476,
+      "pair_skillfortify__cisco": 2373,
+      "pair_agentseal__cisco": 3043,
+      "pair_skillfortify__agentseal": 2534,
+      "pair_skillspector__cisco": 1390
+    },
+    "skillsbench_1650": {
+      "cases": 1650,
+      "case_disagreements": 1025,
+      "complete_four_cases": 1649,
+      "complete_four_disagreements": 1024,
+      "error_cases": 1,
+      "pair_skillspector__agentseal": 601,
+      "pair_skillspector__cisco": 516,
+      "pair_skillfortify__agentseal": 594,
+      "pair_skillfortify__cisco": 642,
+      "pair_agentseal__cisco": 432,
+      "pair_skillspector__skillfortify": 629
+    },
+    "malskillbench": {
+      "cases": 7944,
+      "case_disagreements": 5471,
+      "complete_four_cases": 7936,
+      "complete_four_disagreements": 5469,
+      "error_cases": 8,
+      "pair_skillspector__skillfortify": 2672,
+      "pair_skillfortify__agentseal": 3359,
+      "pair_skillfortify__cisco": 3589,
+      "pair_skillspector__agentseal": 3221,
+      "pair_skillspector__cisco": 2445,
+      "pair_agentseal__cisco": 3070
+    }
+  },
+  "total_cases": 15114,
+  "total_disagreement_pairs": 37163,
+  "note": "Pair disagreement is an output difference, not evidence that the safe scanner inspected the alerting scanner's finding or that either scanner is correct."
+}

@@ -1,0 +1,30 @@
+{
+  "samples": 1000,
+  "findings": 15131,
+  "fp_candidates": 3873,
+  "scanner_positive_samples": {
+    "skillspector": 621,
+    "skillfortify": 568,
+    "agentseal": 411,
+    "cisco": 931,
+    "semgrep": 49
+  },
+  "consensus": {
+    "3": 260,
+    "4": 228,
+    "1": 195,
+    "2": 274,
+    "5": 29,
+    "0": 14
+  },
+  "isolated_positive_samples": 195,
+  "two_or_more_positive_samples": 791,
+  "five_tool_positive_samples": 29,
+  "candidate_reasons": {
+    "documentation_or_example_path": 1917,
+    "info_or_low_severity": 1803,
+    "format_or_policy_only": 1116,
+    "isolated_single_scanner": 301,
+    "platform_clean_and_other_scanners_clear": 251
+  }
+}

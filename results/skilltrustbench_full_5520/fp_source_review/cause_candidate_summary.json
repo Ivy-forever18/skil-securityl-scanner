@@ -1,0 +1,30 @@
+{
+  "fp_pairs": 3128,
+  "findings": 10967,
+  "candidate_cause_counts": {
+    "C1a": 370,
+    "C1b": 661,
+    "C1c": 90,
+    "C2a": 3168,
+    "C2b": 933,
+    "C2c": 1018,
+    "C3a": 507,
+    "C3b": 301,
+    "C4a": 892,
+    "C4b": 99,
+    "C5a": 1929,
+    "C5b": 982,
+    "C9a": 17
+  },
+  "candidate_branch_pair_counts": {
+    "C1": 417,
+    "C2": 1669,
+    "C3": 296,
+    "C4": 559,
+    "C5": 1632,
+    "C9": 17
+  },
+  "unresolved_pairs": 17,
+  "skillspector_tier_disagrees_with_native_overall": 1038,
+  "status": "Automated source-aware candidates, not adjudicated causes"
+}

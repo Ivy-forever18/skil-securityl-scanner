@@ -1,0 +1,10 @@
+{
+  "unique_alerting_scanner_cases": 23311,
+  "top_findings_including_ties": 64336,
+  "source_status": {
+    "unresolved": 32365,
+    "located_with_line": 29587,
+    "file_only": 2384
+  },
+  "note": "A reported top finding is not necessarily executable code. Missing source location or line is retained explicitly; no inferred source match is presented as verified."
+}

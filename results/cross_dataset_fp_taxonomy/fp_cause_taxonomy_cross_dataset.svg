@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1200" viewBox="0 0 2600 1200">
+<rect width="2600" height="1200" fill="#FCFDFE"/>
+<style>text{font-family:Arial,"Noto Sans",sans-serif;fill:#17212B}.title{font-size:32px;font-weight:700}.sub{font-size:18px;fill:#526172}.root{font-size:21px;font-weight:700}.branch{font-size:20px;font-weight:700}.leaf{font-size:18px}.num{font-size:17px;fill:#475667}.head{font-size:17px;font-weight:700}</style>
+<text x="30" y="43" class="title">Cross-dataset FP mechanism taxonomy</text>
+<text x="30" y="73" class="sub">One shared candidate tree; unit: native finding. Counts are automated assignments, not adjudicated false positives.</text>
+<text x="30" y="110" class="root">All benchmark-relative FP findings: 60,621</text>
+<text x="1970" y="148" class="head">STB</text>
+<text x="2120" y="148" class="head">SB-1650</text>
+<text x="2290" y="148" class="head">MSB</text>
+<text x="2450" y="148" class="head">Total</text>
+<rect x="30" y="552" width="230" height="84" rx="12" fill="#EAF0F6" stroke="#8DA1B6"/>
+<text x="48" y="585" class="root">Benchmark FP findings</text>
+<text x="48" y="614" class="num">n=60,621</text>
+<rect x="1090" y="170" width="1480" height="53" rx="9" fill="#FFFFFF" stroke="#1D74B5" stroke-width="1.3"/>
+<text x="1105" y="203" class="leaf">C1a  Test fixture or attack payload</text>
+<text x="1970" y="203" class="num">370</text>
+<text x="2120" y="203" class="num">6</text>
+<text x="2290" y="203" class="num">87</text>
+<text x="2450" y="203" class="num">463</text>
+<rect x="1090" y="235" width="1480" height="53" rx="9" fill="#FFFFFF" stroke="#1D74B5" stroke-width="1.3"/>
+<text x="1105" y="268" class="leaf">C1b  Documentation or example treated as active behavior</text>
+<text x="1970" y="268" class="num">661</text>
+<text x="2120" y="268" class="num">0</text>
+<text x="2290" y="268" class="num">3,804</text>
+<text x="2450" y="268" class="num">4,465</text>
+<rect x="1090" y="300" width="1480" height="53" rx="9" fill="#FFFFFF" stroke="#1D74B5" stroke-width="1.3"/>
+<text x="1105" y="333" class="leaf">C1c  Negation or defensive guidance ignored</text>
+<text x="1970" y="333" class="num">90</text>
+<text x="2120" y="333" class="num">88</text>
+<text x="2290" y="333" class="num">341</text>
+<text x="2450" y="333" class="num">519</text>
+<rect x="665" y="223.5" width="385" height="76" rx="10" fill="#1D74B5"/>
+<text x="680" y="254.5" class="branch" style="fill:#FFFFFF">C1  Content role confusion</text>
+<text x="680" y="284.5" class="num" style="fill:#FFFFFF">5,447 findings</text>
+<path d="M 1050 261.5 L 1068 261.5 L 1068 197 L 1090 197" fill="none" stroke="#1D74B5" stroke-width="1.5"/>
+<path d="M 1050 261.5 L 1068 261.5 L 1068 262 L 1090 262" fill="none" stroke="#1D74B5" stroke-width="1.5"/>
+<path d="M 1050 261.5 L 1068 261.5 L 1068 327 L 1090 327" fill="none" stroke="#1D74B5" stroke-width="1.5"/>
+<rect x="1090" y="385" width="1480" height="53" rx="9" fill="#FFFFFF" stroke="#27836E" stroke-width="1.3"/>
+<text x="1105" y="418" class="leaf">C4a  Unicode or invisible-character interpretation</text>
+<text x="1970" y="418" class="num">892</text>
+<text x="2120" y="418" class="num">207</text>
+<text x="2290" y="418" class="num">1,539</text>
+<text x="2450" y="418" class="num">2,638</text>
+<rect x="1090" y="450" width="1480" height="53" rx="9" fill="#FFFFFF" stroke="#27836E" stroke-width="1.3"/>
+<text x="1105" y="483" class="leaf">C4b  Encoding, binary, or file-type interpretation</text>
+<text x="1970" y="483" class="num">99</text>
+<text x="2120" y="483" class="num">3</text>
+<text x="2290" y="483" class="num">11</text>
+<text x="2450" y="483" class="num">113</text>
+<rect x="665" y="406.0" width="385" height="76" rx="10" fill="#27836E"/>
+<text x="680" y="437.0" class="branch" style="fill:#FFFFFF">C4  Artifact interpretation</text>
+<text x="680" y="467.0" class="num" style="fill:#FFFFFF">2,751 findings</text>
+<path d="M 1050 444.0 L 1068 444.0 L 1068 412 L 1090 412" fill="none" stroke="#27836E" stroke-width="1.5"/>
+<path d="M 1050 444.0 L 1068 444.0 L 1068 477 L 1090 477" fill="none" stroke="#27836E" stroke-width="1.5"/>
+<rect x="1090" y="535" width="1480" height="53" rx="9" fill="#FFFFFF" stroke="#B55D15" stroke-width="1.3"/>
+<text x="1105" y="568" class="leaf">C2a  URL or network primitive called exfiltration</text>
+<text x="1970" y="568" class="num">3,168</text>
+<text x="2120" y="568" class="num">2,288</text>
+<text x="2290" y="568" class="num">20,853</text>
+<text x="2450" y="568" class="num">26,309</text>
+<rect x="1090" y="600" width="1480" height="53" rx="9" fill="#FFFFFF" stroke="#B55D15" stroke-width="1.3"/>
+<text x="1105" y="633" class="leaf">C2b  Credential-shaped text called exposure or access</text>
+<text x="1970" y="633" class="num">933</text>
+<text x="2120" y="633" class="num">1,103</text>
+<text x="2290" y="633" class="num">4,593</text>
+<text x="2450" y="633" class="num">6,629</text>
+<rect x="1090" y="665" width="1480" height="53" rx="9" fill="#FFFFFF" stroke="#B55D15" stroke-width="1.3"/>
+<text x="1105" y="698" class="leaf">C2c  Dual-use command, file access, or automation called abuse</text>
+<text x="1970" y="698" class="num">1,018</text>
+<text x="2120" y="698" class="num">1,073</text>
+<text x="2290" y="698" class="num">3,999</text>
+<text x="2450" y="698" class="num">6,090</text>
+<rect x="665" y="588.5" width="385" height="76" rx="10" fill="#B55D15"/>
+<text x="680" y="619.5" class="branch" style="fill:#FFFFFF">C2  Signal-to-harm escalation</text>
+<text x="680" y="649.5" class="num" style="fill:#FFFFFF">39,028 findings</text>
+<path d="M 1050 626.5 L 1068 626.5 L 1068 562 L 1090 562" fill="none" stroke="#B55D15" stroke-width="1.5"/>
+<path d="M 1050 626.5 L 1068 626.5 L 1068 627 L 1090 627" fill="none" stroke="#B55D15" stroke-width="1.5"/>
+<path d="M 1050 626.5 L 1068 626.5 L 1068 692 L 1090 692" fill="none" stroke="#B55D15" stroke-width="1.5"/>
+<rect x="1090" y="750" width="1480" height="53" rx="9" fill="#FFFFFF" stroke="#8056AE" stroke-width="1.3"/>
+<text x="1105" y="783" class="leaf">C3a  Taint, injection, or cross-file path not established</text>
+<text x="1970" y="783" class="num">507</text>
+<text x="2120" y="783" class="num">131</text>
+<text x="2290" y="783" class="num">710</text>
+<text x="2450" y="783" class="num">1,348</text>
+<rect x="1090" y="815" width="1480" height="53" rx="9" fill="#FFFFFF" stroke="#8056AE" stroke-width="1.3"/>
+<text x="1105" y="848" class="leaf">C3b  Code primitive flagged without execution context</text>
+<text x="1970" y="848" class="num">301</text>
+<text x="2120" y="848" class="num">323</text>
+<text x="2290" y="848" class="num">659</text>
+<text x="2450" y="848" class="num">1,283</text>
+<rect x="665" y="771.0" width="385" height="76" rx="10" fill="#8056AE"/>
+<text x="680" y="802.0" class="branch" style="fill:#FFFFFF">C3  Flow and reachability gap</text>
+<text x="680" y="832.0" class="num" style="fill:#FFFFFF">2,631 findings</text>
+<path d="M 1050 809.0 L 1068 809.0 L 1068 777 L 1090 777" fill="none" stroke="#8056AE" stroke-width="1.5"/>
+<path d="M 1050 809.0 L 1068 809.0 L 1068 842 L 1090 842" fill="none" stroke="#8056AE" stroke-width="1.5"/>
+<rect x="1090" y="900" width="1480" height="53" rx="9" fill="#FFFFFF" stroke="#A54161" stroke-width="1.3"/>
+<text x="1105" y="933" class="leaf">C5a  Manifest or permission metadata</text>
+<text x="1970" y="933" class="num">1,929</text>
+<text x="2120" y="933" class="num">854</text>
+<text x="2290" y="933" class="num">2,515</text>
+<text x="2450" y="933" class="num">5,298</text>
+<rect x="1090" y="965" width="1480" height="53" rx="9" fill="#FFFFFF" stroke="#A54161" stroke-width="1.3"/>
+<text x="1105" y="998" class="leaf">C5b  Dependency or version hygiene</text>
+<text x="1970" y="998" class="num">982</text>
+<text x="2120" y="998" class="num">428</text>
+<text x="2290" y="998" class="num">3,294</text>
+<text x="2450" y="998" class="num">4,704</text>
+<rect x="665" y="921.0" width="385" height="76" rx="10" fill="#A54161"/>
+<text x="680" y="952.0" class="branch" style="fill:#FFFFFF">C5  Policy and hygiene conflation</text>
+<text x="680" y="982.0" class="num" style="fill:#FFFFFF">10,002 findings</text>
+<path d="M 1050 959.0 L 1068 959.0 L 1068 927 L 1090 927" fill="none" stroke="#A54161" stroke-width="1.5"/>
+<path d="M 1050 959.0 L 1068 959.0 L 1068 992 L 1090 992" fill="none" stroke="#A54161" stroke-width="1.5"/>
+<rect x="1090" y="1050" width="1480" height="53" rx="9" fill="#FFFFFF" stroke="#637080" stroke-width="1.3"/>
+<text x="1105" y="1083" class="leaf">C9a  Insufficient context or unmapped signal</text>
+<text x="1970" y="1083" class="num">17</text>
+<text x="2120" y="1083" class="num">129</text>
+<text x="2290" y="1083" class="num">616</text>
+<text x="2450" y="1083" class="num">762</text>
+<rect x="665" y="1038.5" width="385" height="76" rx="10" fill="#637080"/>
+<text x="680" y="1069.5" class="branch" style="fill:#FFFFFF">C9  Unresolved</text>
+<text x="680" y="1099.5" class="num" style="fill:#FFFFFF">762 findings</text>
+<path d="M 1050 1076.5 L 1068 1076.5 L 1068 1077 L 1090 1077" fill="none" stroke="#637080" stroke-width="1.5"/>
+<rect x="295" y="313.75" width="320" height="78" rx="11" fill="#EAF0F6" stroke="#8DA1B6"/>
+<text x="309" y="344.75" class="branch">G1  Evidence and context</text>
+<text x="309" y="374.75" class="num">8,198 findings</text>
+<path d="M 260 594 L 277 594 L 277 352.75 L 295 352.75" fill="none" stroke="#8393A2" stroke-width="1.6"/>
+<path d="M 615 352.75 L 642 352.75 L 642 261.5 L 665 261.5" fill="none" stroke="#8393A2" stroke-width="1.6"/>
+<path d="M 615 352.75 L 642 352.75 L 642 444.0 L 665 444.0" fill="none" stroke="#8393A2" stroke-width="1.6"/>
+<rect x="295" y="678.75" width="320" height="78" rx="11" fill="#EAF0F6" stroke="#8DA1B6"/>
+<text x="309" y="709.75" class="branch">G2  Behavior and flow</text>
+<text x="309" y="739.75" class="num">41,659 findings</text>
+<path d="M 260 594 L 277 594 L 277 717.75 L 295 717.75" fill="none" stroke="#8393A2" stroke-width="1.6"/>
+<path d="M 615 717.75 L 642 717.75 L 642 626.5 L 665 626.5" fill="none" stroke="#8393A2" stroke-width="1.6"/>
+<path d="M 615 717.75 L 642 717.75 L 642 809.0 L 665 809.0" fill="none" stroke="#8393A2" stroke-width="1.6"/>
+<rect x="295" y="920.0" width="320" height="78" rx="11" fill="#EAF0F6" stroke="#8DA1B6"/>
+<text x="309" y="951.0" class="branch">G3  Risk and policy</text>
+<text x="309" y="981.0" class="num">10,002 findings</text>
+<path d="M 260 594 L 277 594 L 277 959.0 L 295 959.0" fill="none" stroke="#8393A2" stroke-width="1.6"/>
+<path d="M 615 959.0 L 642 959.0 L 642 959.0 L 665 959.0" fill="none" stroke="#8393A2" stroke-width="1.6"/>
+<rect x="295" y="1037.5" width="320" height="78" rx="11" fill="#EAF0F6" stroke="#8DA1B6"/>
+<text x="309" y="1068.5" class="branch">G9  Unresolved</text>
+<text x="309" y="1098.5" class="num">762 findings</text>
+<path d="M 260 594 L 277 594 L 277 1076.5 L 295 1076.5" fill="none" stroke="#8393A2" stroke-width="1.6"/>
+<path d="M 615 1076.5 L 642 1076.5 L 642 1076.5 L 665 1076.5" fill="none" stroke="#8393A2" stroke-width="1.6"/>
+<text x="30" y="1165" class="sub">STB = SkillTrustBench; SB-1650 = SkillsBench-1650; MSB = MalSkillBench. C9 = unresolved candidate.</text>
+</svg>
